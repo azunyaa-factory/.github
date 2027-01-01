@@ -1,4 +1,4 @@
-<a href="https://azunyaa.tistory.com/"><img src="./banner.png" width="100%" alt="Azunyaa's Anime Factory, azunyaa.tistory.com"></a>
+<a href="https://azunyaa.tistory.com/"><img src="./banner.png" width="100%" alt="Azunyaa's Anime Factory. 꿈은 이상적으로 과정은 현실적으로"></a>
 
 애니 추천 블로그 [A.A.F](https://azunyaa.tistory.com/)를 꾸리며 만든 도구와 자료입니다.<br>
 Tools and data from A.A.F, a Korean anime blog.
