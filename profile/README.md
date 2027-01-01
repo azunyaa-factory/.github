@@ -3,7 +3,7 @@
 Tools and data made while running [A.A.F](https://azunyaa.tistory.com/), a Korean anime recommendation blog.<br>
 [한국어](https://github.com/azunyaa-factory/.github/blob/main/profile/README.ko.md)
 
-<p><a href="https://github.com/orgs/azunyaa-factory/repositories?q=topic%3Aaaf"><img src="./tile-anime.png" width="33.33%" alt="Anime, data and artwork"></a><a href="https://github.com/orgs/azunyaa-factory/repositories?q=topic%3Atistory"><img src="./tile-tistory.png" width="33.33%" alt="Tistory, skin and tools"></a><a href="https://github.com/orgs/azunyaa-factory/repositories?q=topic%3Aproject-kei"><img src="./tile-kei.png" width="33.33%" alt="Kei, 3D characters"></a></p>
+<p><a href="https://github.com/orgs/azunyaa-factory/repositories?q=topic%3Aaaf"><img src="./thumb-anime.png" width="33.33%" alt="Anime, data and artwork"></a><a href="https://github.com/orgs/azunyaa-factory/repositories?q=topic%3Atistory"><img src="./thumb-tistory.png" width="33.33%" alt="Tistory, skin and tools"></a><a href="https://github.com/orgs/azunyaa-factory/repositories?q=topic%3Aproject-kei"><img src="./thumb-kei.png" width="33.33%" alt="Kei, 3D characters"></a></p>
 
 ## Anime
 
