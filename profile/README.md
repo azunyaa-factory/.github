@@ -3,11 +3,7 @@
 애니 추천 블로그 [A.A.F](https://azunyaa.tistory.com/)를 꾸리며 만든 도구와 자료입니다.<br>
 Tools and data from A.A.F, a Korean anime blog.
 
-<p>
-<a href="https://github.com/orgs/azunyaa-factory/repositories?q=topic%3Aaaf"><img src="./aaf.png" width="32%" alt="애니, 목록과 공식 그림"></a>
-<a href="https://github.com/orgs/azunyaa-factory/repositories?q=topic%3Atistory"><img src="./tistory.png" width="32%" alt="티스토리, 스킨과 도구"></a>
-<a href="https://github.com/orgs/azunyaa-factory/repositories?q=topic%3Aproject-kei"><img src="./project-kei.png" width="32%" alt="케이, 캐릭터 3D"></a>
-</p>
+<p><a href="https://github.com/orgs/azunyaa-factory/repositories?q=topic%3Aaaf"><img src="./aaf.png" width="33.33%" alt="애니, 목록과 공식 그림"></a><a href="https://github.com/orgs/azunyaa-factory/repositories?q=topic%3Atistory"><img src="./tistory.png" width="33.33%" alt="티스토리, 스킨과 도구"></a><a href="https://github.com/orgs/azunyaa-factory/repositories?q=topic%3Aproject-kei"><img src="./project-kei.png" width="33.33%" alt="케이, 캐릭터 3D"></a></p>
 
 ## 애니
 
